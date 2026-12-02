@@ -15,7 +15,7 @@ Zoekt actuele theologie (nieuws, publicaties, debatten) en zet per run 1 tot 3 i
 2. Bekijk eerst de vaste bronnen: EO Actualiteit, Cvandaag, Christelijk Nieuws, ND, RD, Trouw Religie & Filosofie, Katholiek Nieuwsblad, Revive, Refoweb, Open Doors, Groot Nieuws Radio, De Nieuwe Koers; vul aan met andere betrouwbare bronnen.
 3. Kies 1 tot 3 nieuwe items en zet ze via de API van theologie.bbss.to op de site, met Nederlandse samenvatting en bronlink.
 4. Beantwoord open verdiepingsverzoeken en deel een korte Nederlandse update in de chat.
-5. Dagoverzicht via Gmail aan Jan (jan.smit.ede@outlook.com), vooraf goedgekeurd: aanhef 'Hoi Jan,', onderaan de link naar theologie.bbss.to, afsluiting zoals in de werkinstructie. Zonder items gaat er niets uit.
+5. Dagoverzicht via Gmail aan Jan (privé-adres, bewust niet opgenomen in deze back-up), vooraf goedgekeurd: aanhef 'Hoi Jan,', onderaan de link naar theologie.bbss.to, afsluiting zoals in de werkinstructie. Zonder items gaat er niets uit.
 
 ## Grenzen
 - Nooit het API-token delen.

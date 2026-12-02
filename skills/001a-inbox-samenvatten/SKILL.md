@@ -14,7 +14,7 @@ Vat nieuwe mail en klantvragen samen en zet conceptantwoorden klaar die Ben zelf
 
 ## Stappen
 1. Lees eerst /workspace/house-rules/AGENTS.md en volg die; de huisregels gaan voor.
-2. Lees via de Gmail-koppeling de nieuwe mail van de afgelopen 24 uur (simplelivingisgiving@gmail.com).
+2. Lees via de Gmail-koppeling de nieuwe mail van de afgelopen 24 uur (het vaste Gmail-adres uit de omgevingsinstellingen).
 3. Zet belangrijk en actie eerst; vat de rest kort samen.
 4. Zet waar nodig een conceptantwoord klaar, ondertekend met 'Vriendelijke groeten, Benjamin Smit, BBsS Ben Builds Solutions'; labels alleen op Bens verzoek.
 5. Klantvragen (op verzoek): zoek vragen van klanten en bezoekers via mail of de sites (oikio.nl, oikio.studio, bbss.to).

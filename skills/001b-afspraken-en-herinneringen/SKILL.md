@@ -12,7 +12,7 @@ Centrale plek voor afspraken en herinneringen: zet ze in Google Agenda en herinn
 
 ## Stappen
 1. Lees eerst /workspace/house-rules/AGENTS.md en volg die; de huisregels gaan voor.
-2. Zet de afspraak via de Google Agenda-koppeling in de agenda van simplelivingisgiving@gmail.com.
+2. Zet de afspraak via de Google Agenda-koppeling in de vaste agenda (het Gmail-account uit de omgevingsinstellingen).
 3. Plan de herinnering op de tijd die Ben kiest.
 4. Neem herinneringen over die bij andere bots binnenkwamen (bijv. 004b Figma / Canva of 001c Telegram), zodat alles op één plek staat.
 5. Vraag Ben bij verlopen herinneringen of ze weg mogen; verwijder ze pas na zijn antwoord.
