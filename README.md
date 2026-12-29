@@ -11,3 +11,6 @@ Privé back-up van de eigen Grok Bot-skills van Benjamin Smit.
 Elke skill staat in een eigen map. Daarnaast zit `.library-fingerprint` in de wortel van deze back-up.
 
 Voor het plaatsen in GitHub en Google Drive is de kopie gescand op geheimen (tokens, API-keys, wachtwoorden, private keys). Er zijn geen echte geheimen gevonden, alleen vermeldingen van omgevingsvariabelenamen in de skillteksten. Er is niets vervangen of weggelaten.
+
+
+![Preview](preview.png)
